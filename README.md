@@ -13,6 +13,12 @@ Here δ is the minimum allowed distance between the two sets of rotated channels
 
 The same noisy device can require six calls with a shared frame and nine with independent frames. Its displacement from the center of the Bloch ball supplies a direction. With a shared frame, two successive applications of the linear part turn that direction into a measurable oriented volume. Independent frames force the receiver to compare directions on the same side of the device, which costs more calls.
 
+## When storing the first output helps
+
+For the [three-call shared-frame example](science/visibility.md), fix product probes before the calls and allow joint readout at the end. Measuring each output separately attains the best classical first record, with success $`1/2+9t^3/40`$. A depolarizing qubit across the first gap improves this score only above **0.870698568** visibility (rounded). The optimal probes tilt slightly when storage wins.
+
+[Quantum Chirality Receiver](https://github.com/GoGoKo699/Quantum-Chirality-Receiver) supplies the reduction to a first measurement with a retained qubit. Its rotating state triples give a different threshold. With a rotating device and fixed probes the scalar chirality measurement is blind. The [proof and computational checks](science/cover.md) include weak measurements before storage.
+
 ## Read the result
 
 | Question | Start here |

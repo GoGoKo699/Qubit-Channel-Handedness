@@ -7,6 +7,7 @@
 - [Experiment and results](science/README.md) defines mirror orbits, success, and block accounting.
 - [Exact thresholds](science/thresholds.md) classifies the first informative length for separated pairs. Shared axes allow 2, 3, 4 or 6 calls. Independent axes require 9. Equal orbits never separate.
 - [Receiver](science/receiver.md) gives a one-qubit Pauli protocol and decision rule. The transpose is applied to classical estimates.
+- [Three-call visibility](science/visibility.md) optimizes the exact cubic coefficient for fixed product probes and joint final access. The [covering proof](science/cover.md) and [verification guide](verification/README.md#three-call-visibility) include arbitrary weak filters.
 - [Precision](science/precision.md) gives worst-case constant-confidence costs as orbit separation tends to zero. Fixed-length exponents are 12 and 18. The uniform growing-block upper bound covers independent frames and the symmetric shared-frame subclass.
 - [Attribution](references/RELATED_WORK.md) connects the ninth-order determinant to Makhlin and places the adaptive lower bounds in context. [Bibliography](references/references.bib).
 

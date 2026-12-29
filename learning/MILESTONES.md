@@ -286,13 +286,13 @@ The first twelve milestones assemble the experimental model, from one spin to jo
 
 **Central question.** Can entanglement-breaking devices retain a handedness?
 
-**Understanding target.** Use the product-basis Choi decomposition. Compare both determinants on one physical map.
+**Understanding target.** Use the product-basis Choi decomposition. Compare both determinants on one physical map. For the three-call row, compare equal probes with the tilted trine. Explain why a first measurement can reach the classical optimum while a sufficiently reliable qubit does better.
 
 **Prerequisites.** M03, M18, M23.
 
 **Conceptual connection.** Shows how the frame convention changes the threshold at fixed channel.
 
-**Source.** [Examples and Choi proof](../science/thresholds.md#physical-examples)
+**Source.** [Examples and Choi proof](../science/thresholds.md#physical-examples) · [Probe geometry](README.md#which-system-rotates) · [First-gap comparison](../science/visibility.md)
 
 ### M25 Stable separation
 

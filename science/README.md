@@ -50,3 +50,7 @@ d=6\ \text{or}\ 9,
 It also gives a bound uniform in growing block length for independent frames and for the shared-frame subclass with symmetric linear part. The threshold describes when information first appears. The precision bound measures how faint that information can be.
 
 The [comparison](../references/RELATED_WORK.md) identifies the existing two-qubit invariant behind the independent-frame test and the separate roles of moment matching, channel simulation and estimation.
+
+## One-block success
+
+The [three-call visibility theorem](visibility.md) asks how large the first advantage can be in a particular shared-frame block. Fix product probes in advance and compare a classical first record with one noisy qubit plus classical records. Both receivers may keep the second output. The calculation combines the [classical optimum](classical.md), [ideal optimum](ideal.md) and the [bound for arbitrary filters](cover.md). Its restriction on probes applies only to this comparison.

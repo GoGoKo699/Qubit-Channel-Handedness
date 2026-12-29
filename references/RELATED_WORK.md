@@ -23,3 +23,7 @@ Three related experiments help locate the resource differences.
 - [Quantum Holonomy Readout](https://github.com/GoGoKo699/Quantum-Holonomy-Readout/blob/f7f0d9447ffc3bfa73019c588d8b916589523c86/science/robustness.md) studies weak visibility in photonic states with local frames and a graph-dependent threshold. The comparison here uses a callable affine channel, two port conventions and separation across the full class of qubit mirror pairs.
 
 These comparisons identify the ingredients used in the proofs and the scope of the operational claims. The [bibliography](references.bib) gives the paper records.
+
+## A product-probe experiment with noisy storage
+
+The [ordered-state converse](https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/173c484abc7d04a25fbae59ffa320a340d5380e4/science/converse.md) refines first-stage records to individual Kraus operators. It uses a singlet–triplet identity for a purely alternating signal. [Wehner, Schaffner and Terhal](https://arxiv.org/abs/0711.2895) compare early measurements and noisy storage when a basis is revealed later. Here the side information consists of two further channel outputs. The probe axes influence the averaged difference. The [three-call theorem](../science/visibility.md) optimizes the probes together with the instrument and includes a separate bound on partial measurements.

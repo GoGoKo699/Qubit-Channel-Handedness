@@ -1,0 +1,17 @@
+# Qubit Channel Handedness
+
+> Distinguish a known qubit channel from its complex conjugate under hidden proper rotations renewed independently every b calls. The sign is fixed. Only ordinary forward channel slots are supplied.
+
+## Understand the result
+
+- [Experiment and results](science/README.md) defines mirror orbits, success, and block accounting.
+- [Exact thresholds](science/thresholds.md) classifies the first informative length for separated pairs. Shared axes allow 2, 3, 4 or 6 calls. Independent axes require 9. Equal orbits never separate.
+- [Receiver](science/receiver.md) gives a one-qubit Pauli protocol and decision rule. The transpose is applied to classical estimates.
+- [Precision](science/precision.md) gives worst-case constant-confidence costs as orbit separation tends to zero. Fixed-length exponents are 12 and 18. The uniform growing-block upper bound covers independent frames and the symmetric shared-frame subclass.
+- [Attribution](references/RELATED_WORK.md) connects the ninth-order determinant to Makhlin and places the adaptive lower bounds in context. [Bibliography](references/references.bib).
+
+## Study and reproduce
+
+- [Bridge](learning/README.md) translates the Bartlett–Rudolph–Spekkens twirl and gives a two-copy example.
+- [Thirty milestones](learning/MILESTONES.md) lead from Bloch coordinates to the statistical converse.
+- [Verification](verification/README.md) gives commands and finite-check scope. The [script](verification/check.py) checks Born probabilities, sample orbits, physical channels, mixture weights and polynomial Laplacians.

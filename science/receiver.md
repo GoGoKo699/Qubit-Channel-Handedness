@@ -44,3 +44,5 @@ Choose any nonzero test from the [threshold theorems](thresholds.md) and orient 
 Report the nominal sign with probability $`(1+Y/L)/2`$. Both conditional success probabilities equal $`1/2+p(x)/(2L)`$. Alternatively retain the full scores and compare their average over blocks with zero. This is the starting point of the [precision analysis](precision.md).
 
 The protocol needs ordinary qubit sources, Pauli measurements, local randomness and classical storage. It uses no entanglement and no quantum memory. The optimal advantage at a given number of calls could have a better constant.
+
+The [three-call experiment](visibility.md) gives an exact example. Fix three tilted probes and measure the three outputs on equatorial axes separated by 120 degrees. This already saturates the classical first-gap bound, even against an arbitrary joint readout of the last pair.
